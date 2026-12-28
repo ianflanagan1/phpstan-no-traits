@@ -1,0 +1,9 @@
+services:
+    -
+        class: IanFlanagan\PhpstanRules\NoTraits\NoTraitDeclarationsRule
+        tags:
+            - phpstan.rules.rule
+    -
+        class: IanFlanagan\PhpstanRules\NoTraits\NoTraitUsesRule
+        tags:
+            - phpstan.rules.rule
